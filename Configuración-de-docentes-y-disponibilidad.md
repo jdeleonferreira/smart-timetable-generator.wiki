@@ -3,7 +3,7 @@ máxima y fuera de las franjas en que declaró no estar disponible. Esta guía d
 
 | | |
 |---|---|
-| **Rol** | Coordinador o administrador. Cada docente puede registrar su propia disponibilidad; consulte [[Guía del docente|Guía-del-docente]]. |
+| **Rol** | Coordinador o administrador. Cada docente puede registrar su propia disponibilidad; consulte [Guía del docente](Guía-del-docente). |
 | **Ubicación** | Menú **Docentes**. |
 
 ## Registrar o modificar un docente

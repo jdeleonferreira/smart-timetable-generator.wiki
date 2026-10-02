@@ -17,7 +17,7 @@ componentes:
 | Componente | Contenido |
 |---|---|
 | Variables de decisión | Para cada asignatura de cada curso, el día y la franja de cada hora. |
-| Restricciones | Las [[reglas obligatorias|Reglas-del-generador]]: ausencia de cruces, límites diarios, disponibilidad, espacios. |
+| Restricciones | Las [reglas obligatorias](Reglas-del-generador): ausencia de cruces, límites diarios, disponibilidad, espacios. |
 | Función objetivo | Las preferencias: ubicar todas las horas, equilibrar la carga diaria y evitar franjas libres intermedias. |
 
 El modelo se resuelve con CP-SAT, el motor de programación por restricciones de Google OR-Tools, utilizado también en

@@ -56,10 +56,10 @@ flowchart LR
 
 | Objetivo | Sección |
 |---|---|
-| Aprender a usar la aplicación | [[Tutorial: primer horario|Tutorial-primer-horario]] |
+| Aprender a usar la aplicación | [Tutorial: primer horario](Tutorial-primer-horario) |
 | Realizar una tarea específica | Guías prácticas |
 | Consultar un dato exacto | Referencia |
-| Comprender el funcionamiento interno | [[Funcionamiento del generador|Funcionamiento-del-generador]] |
+| Comprender el funcionamiento interno | [Funcionamiento del generador](Funcionamiento-del-generador) |
 
 ### Guías prácticas
 

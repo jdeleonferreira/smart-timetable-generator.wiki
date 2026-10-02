@@ -6,7 +6,7 @@ rol de docente.
 |---|---|
 | **Resultado** | Horario semanal publicado de los 24 cursos de la *Sede Principal* (Preescolar a 11º). |
 | **Duración estimada** | 15 minutos. |
-| **Requisito** | Aplicación en ejecución en Development. Consulte [[Instalación y arranque|Instalación-y-arranque]]. |
+| **Requisito** | Aplicación en ejecución en Development. Consulte [Instalación y arranque](Instalación-y-arranque). |
 
 > [!NOTE]
 > Los datos de ejemplo incluyen una sede con jornada de mañana (8 franjas de clase, de lunes a viernes), el año

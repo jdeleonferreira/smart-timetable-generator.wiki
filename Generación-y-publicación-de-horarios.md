@@ -2,7 +2,7 @@
 |---|---|
 | **Rol** | Coordinador de la sede o administrador. |
 | **Ubicación** | Menú **Horarios**. |
-| **Requisitos previos** | Plan de estudios ([[Preparación del plan de estudios|Preparación-del-plan-de-estudios]]) y docentes ([[Configuración de docentes y disponibilidad|Configuración-de-docentes-y-disponibilidad]]) actualizados. |
+| **Requisitos previos** | Plan de estudios ([Preparación del plan de estudios](Preparación-del-plan-de-estudios)) y docentes ([Configuración de docentes y disponibilidad](Configuración-de-docentes-y-disponibilidad)) actualizados. |
 
 ## Ciclo de vida de un horario
 
@@ -38,7 +38,7 @@ Al finalizar se muestra uno de los siguientes estados:
 | Estado | Significado | Acción |
 |---|---|---|
 | **Completado** | Todas las clases fueron ubicadas. | Revisar y publicar. |
-| **Completado con clases sin ubicar** | Una o más horas no pudieron ubicarse sin infringir una regla; el mensaje detalla cuáles. | Consultar [[Resolución de clases sin ubicar|Resolución-de-clases-sin-ubicar]]. |
+| **Completado con clases sin ubicar** | Una o más horas no pudieron ubicarse sin infringir una regla; el mensaje detalla cuáles. | Consultar [Resolución de clases sin ubicar](Resolución-de-clases-sin-ubicar). |
 | **Sin solución posible** | Los datos contienen restricciones incompatibles. | Revisar el mensaje, corregir los datos y generar nuevamente. |
 | **Falló** | Se produjo un error durante el proceso. | Revisar el mensaje y generar nuevamente. |
 
