@@ -1,41 +1,46 @@
+Esta guía describe las funciones disponibles para el rol de docente: registro de disponibilidad, consulta de horarios
+publicados y consulta del plan de estudios.
 
-Como docente puede **marcar las horas en que no puede dictar clase**, **consultar sus horarios** y ver el plan de
-estudios.
+## Inicio de sesión
 
-## Entrar
-
-Entre con el correo y la contraseña que le dio el administrador. Elija el **Año lectivo** y la **Sede** en la barra
-superior.
+Inicie sesión con el correo y la contraseña proporcionados por el administrador. Seleccione el **Año lectivo** y la
+**Sede** en la barra superior.
 
 > [!NOTE]
-> Si no ve **Mi disponibilidad** en el menú, su usuario no está vinculado a su ficha de docente. Pídaselo al
-> administrador.
+> La opción **Mi disponibilidad** solo aparece si el usuario está vinculado a una ficha de docente. Si no aparece,
+> solicite la vinculación al administrador.
 
-## Marcar su disponibilidad
+## Registro de disponibilidad
 
-Hágalo **antes** de que el coordinador genere el horario: es la única forma de que el generador sepa cuándo no puede.
+La disponibilidad debe registrarse antes de que el coordinador genere el horario; es la información que utiliza el
+generador para no asignar clases en las franjas indicadas.
 
-1. Pulse **Mi disponibilidad**.
-2. Elija una marca:
-   - **✕ No puede**: nunca le pondrán clase a esa hora.
-   - **~ Prefiere evitar**: se intentará no usarla.
-   - **Borrar**: la hora queda libre.
-3. Pulse las horas en la cuadrícula. Pulse el **nombre de un día** para marcarlo entero, o una **hora** para marcarla
-   todos los días.
-4. Si trabaja en varias sedes, elija la **Sede** y repita.
-5. Pulse **Guardar disponibilidad**.
+1. Haga clic en **Mi disponibilidad**.
+2. Seleccione una marca:
 
-> [!TIP]
-> Marque como **No puede** solo lo imprescindible (otro trabajo, otra sede). Para lo demás use **Prefiere evitar**:
-> así el horario sale mejor para todos.
+   | Marca | Tratamiento en la generación |
+   |---|---|
+   | **✕ No puede** | No se asignan clases en la franja. |
+   | **~ Prefiere evitar** | La franja se utiliza solo si no existe otra opción válida. |
+   | **Borrar** | Elimina la marca de la franja. |
 
-## Consultar su horario
+3. Haga clic en las celdas correspondientes. Al hacer clic en el nombre de un día se marca el día completo; al hacer
+   clic en una franja, esa franja en todos los días.
+4. Si trabaja en más de una sede, seleccione cada **Sede** y repita el procedimiento.
+5. Haga clic en **Guardar disponibilidad**.
 
-1. Pulse **Horarios**.
-2. Abra el horario del periodo. Solo aparecen los **publicados**; si la lista está vacía, aún no se ha publicado
-   ninguno.
-3. Se abre directamente **su** horario (pestaña **Por docente**). También puede ver **Por curso** e **Institucional**.
+> [!IMPORTANT]
+> Reserve la marca **No puede** para las franjas en las que la presencia es imposible (por ejemplo, compromisos en otra
+> institución). Las restricciones estrictas reducen las combinaciones disponibles para todos los cursos que el docente
+> atiende.
 
-## Consultar el plan de estudios
+## Consulta de horarios
 
-Pulse **Plan de estudios** para ver las materias de cada grado y sus horas semanales. Es solo de consulta.
+1. Haga clic en **Horarios**. La lista incluye únicamente los horarios publicados.
+2. Abra el horario del periodo. Se muestra la pestaña **Por docente** con el horario propio; las pestañas
+   **Por curso** e **Institucional** permiten consultar el resto de la sede.
+
+## Consulta del plan de estudios
+
+La opción **Plan de estudios** muestra las asignaturas de cada grado y su intensidad horaria semanal, en modo de solo
+lectura.

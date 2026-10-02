@@ -1,40 +1,48 @@
 # Smart Timetable Generator
 
-Genera los horarios de un colegio a partir de su **plan de estudios**: usted dice qué materias tiene cada grado y
-cuántas horas a la semana, y la aplicación reparte las clases en la semana sin cruces de cursos, docentes ni salones.
+Smart Timetable Generator es una aplicación web que genera los horarios escolares de una institución a partir de su
+**plan de estudios**. El usuario registra las asignaturas de cada grado con su intensidad horaria semanal, los
+docentes y su disponibilidad; la aplicación distribuye las clases en la semana sin cruces de cursos, docentes ni
+espacios.
 
 > [!TIP]
-> **¿Primera vez?** Siga el [[Tutorial: su primer horario|Tutorial-su-primer-horario]]. En unos 15 minutos genera y
-> publica un horario completo con los datos de ejemplo.
+> Para conocer la aplicación, siga el [[Tutorial: primer horario|Tutorial-primer-horario]]. Con los datos de ejemplo
+> se genera y publica el horario completo de una sede en aproximadamente 15 minutos.
 
 ---
 
-## ¿Qué es?
+## Descripción general
 
-Una aplicación web para coordinadores académicos. Reúne en un solo lugar el plan de estudios, los docentes y su
-disponibilidad, y con eso **genera** el horario de toda la sede: por curso, por docente e institucional.
+La aplicación está dirigida a coordinadores académicos y administradores de instituciones educativas. Centraliza el
+plan de estudios, los docentes, los cursos y los espacios de cada sede, y a partir de esa información genera tres
+vistas del horario: **por curso**, **por docente** e **institucional** (todos los cursos en un día).
 
-## ¿Para qué sirve?
+## Funcionalidades
 
-- **Ahorrar semanas de trabajo manual.** Un colegio de 24 cursos tiene más de 800 clases semanales que cuadrar.
-- **Cumplir el plan de estudios al pie de la letra.** Cada materia recibe exactamente sus horas semanales.
-- **Tratar bien a los docentes.** Se respeta su carga máxima y las horas en que no pueden dictar clase.
-- **Cuidar la jornada de los estudiantes.** Pocas horas de una misma materia por día y sin huecos en la jornada.
-- **Cambiar sin miedo.** Si cambia el plan o un docente, se vuelve a generar en minutos.
+| Funcionalidad | Descripción |
+|---|---|
+| Plan de estudios | Registro de asignaturas por grado con intensidad horaria (IH) semanal, forma de dictado y reglas de distribución. |
+| Gestión de docentes | Áreas, sedes, carga máxima semanal y diaria, y disponibilidad por franja. |
+| Asignación de docentes | Asignación manual por curso y asignatura, o propuesta automática durante la generación. |
+| Generación del horario | Distribución automática de las clases mediante un motor de optimización. |
+| Publicación | Los docentes acceden únicamente a los horarios publicados. |
+| Control de acceso | Tres roles (administrador, coordinador, docente) con permisos por sede. |
 
-## ¿Qué problema resuelve?
+## Problema que resuelve
 
-Armar un horario a mano obliga a cumplir muchas condiciones a la vez: un curso no puede tener dos clases al mismo
-tiempo, un docente tampoco, una sala de informática tampoco; Matemáticas no debería caer cuatro veces el mismo día; el
-profesor que trabaja los martes en otra sede no puede tener clase aquí ese día… Basta mover una clase para romper otra.
+La elaboración manual de un horario exige cumplir simultáneamente un conjunto amplio de restricciones: un curso, un
+docente o un espacio no pueden tener dos clases en la misma franja; cada asignatura debe recibir exactamente su
+intensidad horaria; las horas de una asignatura deben distribuirse en la semana; y los docentes que trabajan en varias
+sedes no pueden tener clases simultáneas. Una sede de 24 cursos requiere ubicar más de 800 clases semanales, y cada
+cambio puede invalidar decisiones anteriores.
 
-Smart Timetable Generator traduce esas condiciones a un modelo matemático y usa un motor de optimización
-(Google OR-Tools, CP-SAT) que encuentra el mejor horario posible. Si algo no cabe, **no falla**: ubica todo lo que puede
-y explica lo que faltó.
+Smart Timetable Generator expresa estas condiciones como un modelo matemático y lo resuelve con Google OR-Tools
+(CP-SAT). Cuando no es posible ubicar todas las clases sin infringir una regla, la aplicación ubica las que sí son
+posibles e informa cuáles quedaron pendientes.
 
 ```mermaid
 flowchart LR
-    A[Plan de estudios<br/>materias × grados × horas] --> D{{Generador}}
+    A[Plan de estudios<br/>asignaturas × grados × horas] --> D{{Generador}}
     B[Docentes<br/>áreas, carga, disponibilidad] --> D
     C[Cursos y espacios<br/>salones, salas especiales] --> D
     D --> E[Horario por curso]
@@ -44,28 +52,26 @@ flowchart LR
 
 ---
 
-## Documentación
+## Organización de la documentación
 
-La wiki está organizada según lo que usted necesita en cada momento:
-
-| Si quiere… | Lea |
+| Objetivo | Sección |
 |---|---|
-| **Aprender** a usar la aplicación desde cero | [[Tutorial: su primer horario|Tutorial-su-primer-horario]] |
-| **Hacer** una tarea concreta | Las **guías prácticas** (abajo) |
-| **Consultar** un dato exacto | La **referencia** |
-| **Entender** por qué funciona así | [[Cómo funciona el generador|Cómo-funciona-el-generador]] |
+| Aprender a usar la aplicación | [[Tutorial: primer horario|Tutorial-primer-horario]] |
+| Realizar una tarea específica | Guías prácticas |
+| Consultar un dato exacto | Referencia |
+| Comprender el funcionamiento interno | [[Funcionamiento del generador|Funcionamiento-del-generador]] |
 
 ### Guías prácticas
 
-- [[Instalar y arrancar|Instalar-y-arrancar]]
-- [[Preparar el plan de estudios|Preparar-el-plan-de-estudios]]
-- [[Configurar docentes y disponibilidad|Configurar-docentes-y-disponibilidad]]
-- [[Asignar docentes a los cursos|Asignar-docentes-a-los-cursos]]
-- [[Generar y publicar un horario|Generar-y-publicar-un-horario]]
-- [[Resolver clases sin ubicar|Resolver-clases-sin-ubicar]]
+- [[Instalación y arranque|Instalación-y-arranque]]
+- [[Preparación del plan de estudios|Preparación-del-plan-de-estudios]]
+- [[Configuración de docentes y disponibilidad|Configuración-de-docentes-y-disponibilidad]]
+- [[Asignación de docentes|Asignación-de-docentes]]
+- [[Generación y publicación de horarios|Generación-y-publicación-de-horarios]]
+- [[Resolución de clases sin ubicar|Resolución-de-clases-sin-ubicar]]
 - [[Guía del docente|Guía-del-docente]]
-- [[Administrar usuarios y materias|Administrar-usuarios-y-materias]]
-- [[Configurar un entorno real|Configurar-un-entorno-real]]
+- [[Administración de usuarios y asignaturas|Administración-de-usuarios-y-asignaturas]]
+- [[Configuración de un entorno de producción|Configuración-de-un-entorno-de-producción]]
 
 ### Referencia
 
@@ -75,11 +81,11 @@ La wiki está organizada según lo que usted necesita en cada momento:
 
 ### Explicación
 
-- [[Cómo funciona el generador|Cómo-funciona-el-generador]]
+- [[Funcionamiento del generador|Funcionamiento-del-generador]]
 - [[Preguntas frecuentes|Preguntas-frecuentes]]
 
 ---
 
-¿Es desarrollador? La arquitectura, la API y las pruebas están en el
-[README](https://github.com/jdeleonferreira/smart-timetable-generator#readme) y en las
-[decisiones de arquitectura](https://github.com/jdeleonferreira/smart-timetable-generator/tree/main/docs/adr).
+La documentación técnica (arquitectura, API y pruebas) se encuentra en el
+[README](https://github.com/jdeleonferreira/smart-timetable-generator#readme) y en los
+[registros de decisiones de arquitectura](https://github.com/jdeleonferreira/smart-timetable-generator/tree/main/docs/adr).

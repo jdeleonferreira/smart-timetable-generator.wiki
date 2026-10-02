@@ -1,60 +1,63 @@
+## Plan de estudios
 
-### Plan de estudios
+**¿Por qué no es posible modificar el plan de estudios?**
+El plan está en estado **Aprobado** y debe reabrirse con **Reabrir**, o el rol del usuario no lo permite: el
+coordinador solo modifica el plan de su sede y el docente tiene acceso de solo lectura.
 
-**¿Por qué no puedo editar el plan?**
-Está **Aprobado** (pulse **Reabrir**), o su rol no lo permite: el coordinador solo edita el plan de su sede y el
-docente solo consulta.
+**¿Es necesario registrar el plan completo cada año?**
+No. Al crear el plan, la opción **Copiar de** permite partir del plan de un año anterior.
 
-**¿Necesito crear el plan desde cero cada año?**
-No. Al crearlo, use **Copiar de** y elija el plan del año anterior.
+**¿Cuál es la diferencia entre una asignatura transversal y una en contrajornada?**
+La asignatura transversal no tiene horas propias y se desarrolla dentro de otra asignatura. La asignatura en
+contrajornada tiene horas propias, que se ubican en una jornada distinta de la del curso.
 
-**¿Qué diferencia hay entre Transversal y Contrajornada?**
-La transversal **no tiene horas propias**: se trabaja dentro de otra materia. La de contrajornada **sí tiene horas**,
-pero se dicta en otra jornada.
+## Docentes
 
-### Docentes
+**¿Es necesario asignar todos los docentes antes de generar?**
+No. El generador propone un docente para cada asignatura sin asignación manual. Las propuestas pueden modificarse
+posteriormente en **Asignación de docentes**.
 
-**¿Tengo que asignar todos los docentes antes de generar?**
-No. Las materias sin docente reciben una propuesta al generar. Puede cambiarlas después en **Asignación de docentes**.
+**¿Cuál es la diferencia entre «No puede» y «Prefiere evitar»?**
+**No puede** es una restricción obligatoria: no se asignan clases en la franja. **Prefiere evitar** es una
+preferencia: la franja se utiliza solo si no existe otra opción válida.
 
-**¿Qué diferencia hay entre «No puede» y «Prefiere evitar»?**
-*No puede* es una regla: nunca se pone clase ahí. *Prefiere evitar* es una preferencia: se usa solo si no hay otra
-opción.
+**¿Cómo se evitan los cruces de un docente que trabaja en varias sedes?**
+Las clases del docente en horarios de otras sedes para el mismo periodo ocupan las franjas correspondientes y se suman
+a su carga. Se recomienda generar primero el horario de la sede en la que el docente tiene mayor número de horas.
 
-**Un docente trabaja en dos sedes. ¿Cómo se evitan los cruces?**
-Las clases que ya tiene en los horarios de la otra sede, para el mismo periodo, ocupan esas horas y cuentan para su
-carga. Genere primero la sede donde tiene más horas.
+## Horarios
 
-### Horarios
+**¿Qué debe hacerse si quedan clases sin ubicar?**
+Consulte [[Resolución de clases sin ubicar|Resolución-de-clases-sin-ubicar]].
 
-**Quedaron clases sin ubicar. ¿Qué hago?**
-Vea [[Resolver clases sin ubicar|Resolver-clases-sin-ubicar]].
+**¿Qué se conserva al generar nuevamente un horario?**
+Se reemplazan todas las clases del borrador. Se conservan las asignaciones manuales de docentes; las asignaciones
+propuestas pueden cambiar.
 
-**¿Generar otra vez borra lo que tenía?**
-Reemplaza las clases del borrador. Las asignaciones **manuales** de docentes se conservan; las propuestas pueden
-cambiar.
+**¿Por qué dos generaciones producen horarios distintos?**
+Un mismo conjunto de datos admite varios horarios con la misma calidad. Consulte
+[[Funcionamiento del generador|Funcionamiento-del-generador]].
 
-**¿Por qué el horario sale distinto cada vez que genero?**
-Suele haber muchos horarios igual de buenos y el generador puede encontrar otro. Vea
-[[Cómo funciona el generador|Cómo-funciona-el-generador]].
+**¿Es posible mover una clase manualmente?**
+No en la versión actual. Es posible cambiar el docente en **Asignación de docentes**; para otros cambios, ajuste el
+plan de estudios o la disponibilidad y genere nuevamente.
 
-**¿Puedo mover una clase a mano?**
-Todavía no. Puede cambiar el docente en **Asignación de docentes**; para lo demás, ajuste el plan o la disponibilidad
-y vuelva a generar.
+**¿Es posible modificar un horario publicado?**
+No. Debe crearse, generarse y publicarse un horario nuevo para el mismo periodo.
 
-**¿Puedo cambiar un horario publicado?**
-No. Cree un horario nuevo para el periodo, genérelo y publíquelo.
+**¿Por qué un docente no visualiza el horario?**
+Los docentes solo acceden a horarios publicados, y su usuario debe estar vinculado a su ficha de docente.
 
-**¿Por qué un docente no ve el horario?**
-Los docentes solo ven horarios **publicados**, y su usuario debe estar vinculado a su ficha de docente.
+**¿Cómo se aplica el horario en días con franjas de menor duración (tipo B)?**
+El horario se define por franjas. En un día de tipo B se mantiene el orden de las clases y solo cambian las horas de
+inicio y fin.
 
-**¿Qué pasa en los días con clases más cortas (tipo B)?**
-El horario se arma por franjas. Un día tipo B mantiene el orden de las clases; solo cambian las horas de inicio y fin.
+## Cuentas de usuario
 
-### Cuentas
+**La cuenta está bloqueada.**
+Tras 5 intentos fallidos, la cuenta se bloquea durante 5 minutos. El administrador puede desbloquearla al establecer
+una contraseña nueva.
 
-**Mi cuenta está bloqueada.**
-Tras 5 intentos fallidos se bloquea 5 minutos. Espere, o pida al administrador que le fije una contraseña nueva.
-
-**Me sacó de la sesión sin motivo.**
-La sesión dura 8 horas. También se cierra si el administrador cambia su contraseña, su rol o su sede.
+**La sesión se cerró sin intervención del usuario.**
+La sesión tiene una duración de 8 horas. También se cierra cuando el administrador modifica la contraseña, el rol o la
+sede del usuario, o lo desactiva.

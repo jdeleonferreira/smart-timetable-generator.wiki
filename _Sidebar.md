@@ -1,18 +1,18 @@
 ### [[Inicio|Home]]
 
-**Empezar**
-- [[Tutorial: su primer horario|Tutorial-su-primer-horario]]
+**Tutorial**
+- [[Primer horario|Tutorial-primer-horario]]
 
 **Guías prácticas**
-- [[Instalar y arrancar|Instalar-y-arrancar]]
-- [[Preparar el plan de estudios|Preparar-el-plan-de-estudios]]
-- [[Configurar docentes y disponibilidad|Configurar-docentes-y-disponibilidad]]
-- [[Asignar docentes a los cursos|Asignar-docentes-a-los-cursos]]
-- [[Generar y publicar un horario|Generar-y-publicar-un-horario]]
-- [[Resolver clases sin ubicar|Resolver-clases-sin-ubicar]]
+- [[Instalación y arranque|Instalación-y-arranque]]
+- [[Preparación del plan de estudios|Preparación-del-plan-de-estudios]]
+- [[Configuración de docentes y disponibilidad|Configuración-de-docentes-y-disponibilidad]]
+- [[Asignación de docentes|Asignación-de-docentes]]
+- [[Generación y publicación de horarios|Generación-y-publicación-de-horarios]]
+- [[Resolución de clases sin ubicar|Resolución-de-clases-sin-ubicar]]
 - [[Guía del docente|Guía-del-docente]]
-- [[Administrar usuarios y materias|Administrar-usuarios-y-materias]]
-- [[Configurar un entorno real|Configurar-un-entorno-real]]
+- [[Administración de usuarios y asignaturas|Administración-de-usuarios-y-asignaturas]]
+- [[Configuración de un entorno de producción|Configuración-de-un-entorno-de-producción]]
 
 **Referencia**
 - [[Roles y permisos|Roles-y-permisos]]
@@ -20,5 +20,5 @@
 - [[Glosario|Glosario]]
 
 **Explicación**
-- [[Cómo funciona el generador|Cómo-funciona-el-generador]]
+- [[Funcionamiento del generador|Funcionamiento-del-generador]]
 - [[Preguntas frecuentes|Preguntas-frecuentes]]
