@@ -1,4 +1,3 @@
-# Resolver clases sin ubicar
 
 Si el resultado de la generación es **Completado con clases sin ubicar**, el generador no encontró lugar para algunas
 horas **sin romper una regla**. En lugar de romperla, las deja fuera y lo informa.

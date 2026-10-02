@@ -1,4 +1,3 @@
-# Instalar y arrancar
 
 Cómo poner la aplicación en marcha en un equipo de desarrollo o de pruebas, con los datos de ejemplo.
 

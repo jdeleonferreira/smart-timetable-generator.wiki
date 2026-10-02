@@ -1,4 +1,3 @@
-# Tutorial: su primer horario
 
 En este tutorial va a generar y publicar el horario del **Periodo 1** de un colegio de ejemplo, y luego lo verá
 como lo ve un docente. Tarda unos 15 minutos.

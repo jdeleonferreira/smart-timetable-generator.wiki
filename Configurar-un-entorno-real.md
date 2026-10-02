@@ -1,4 +1,3 @@
-# Configurar un entorno real
 
 Fuera de **Development** la aplicación no carga datos ni usuarios de ejemplo. Antes de arrancarla necesita tres valores.
 

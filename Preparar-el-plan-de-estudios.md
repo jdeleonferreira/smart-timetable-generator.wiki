@@ -1,4 +1,3 @@
-# Preparar el plan de estudios
 
 El plan de estudios dice **qué materias se dictan en cada grado y cuántas horas a la semana**. Es la entrada principal
 del generador: si el plan está bien, el horario sale bien.

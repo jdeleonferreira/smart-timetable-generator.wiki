@@ -1,4 +1,3 @@
-# Preguntas frecuentes
 
 ### Plan de estudios
 

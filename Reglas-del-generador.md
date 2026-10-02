@@ -1,4 +1,3 @@
-# Reglas del generador
 
 Lista completa de lo que el generador tiene en cuenta. Para entender **cómo** las combina, vea
 [[Cómo funciona el generador|Cómo-funciona-el-generador]].

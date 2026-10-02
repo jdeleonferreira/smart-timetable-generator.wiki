@@ -1,4 +1,3 @@
-# Administrar usuarios y materias
 
 **Quién:** solo el **administrador**.
 

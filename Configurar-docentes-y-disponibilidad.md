@@ -1,4 +1,3 @@
-# Configurar docentes y disponibilidad
 
 El generador solo asigna a un docente materias de sus áreas, en sus sedes, sin pasar de su carga y fuera de las horas en
 que no puede. Esta guía explica cómo dejar esos datos al día.

@@ -1,4 +1,3 @@
-# Cómo funciona el generador
 
 Esta página explica **qué pasa** cuando pulsa **Generar** y **por qué** el generador se comporta como lo hace. No hace
 falta leerla para usar la aplicación, pero ayuda a entender los resultados.

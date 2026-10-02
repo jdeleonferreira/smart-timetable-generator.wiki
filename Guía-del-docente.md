@@ -1,4 +1,3 @@
-# Guía del docente
 
 Como docente puede **marcar las horas en que no puede dictar clase**, **consultar sus horarios** y ver el plan de
 estudios.

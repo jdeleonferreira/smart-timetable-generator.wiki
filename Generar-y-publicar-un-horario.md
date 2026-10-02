@@ -1,4 +1,3 @@
-# Generar y publicar un horario
 
 **Quién:** coordinador de la sede o administrador.
 **Dónde:** menú **Horarios**.

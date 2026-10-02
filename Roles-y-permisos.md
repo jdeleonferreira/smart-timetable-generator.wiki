@@ -1,4 +1,3 @@
-# Roles y permisos
 
 | Acción | Administrador | Coordinador | Docente |
 |---|:-:|:-:|:-:|

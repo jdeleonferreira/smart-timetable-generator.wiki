@@ -1,4 +1,3 @@
-# Glosario
 
 | Término | Definición |
 |---|---|

@@ -1,4 +1,3 @@
-# Asignar docentes a los cursos
 
 La **asignación de docentes** dice qué docente dicta cada materia en cada curso: por ejemplo, Matemáticas de 6ºA →
 profesora Ana Gómez.
