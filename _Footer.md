@@ -1,0 +1,1 @@
+[Inicio](Home) · [Tutorial](Tutorial-su-primer-horario) · [Preguntas frecuentes](Preguntas-frecuentes) · ¿Falta algo o hay un error? [Abra un issue](https://github.com/jdeleonferreira/smart-timetable-generator/issues/new)
